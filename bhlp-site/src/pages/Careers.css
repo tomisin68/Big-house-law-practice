@@ -1,0 +1,211 @@
+.careers-page { background: var(--dark); }
+
+.careers-hero {
+  position: relative;
+  padding: 200px 0 100px;
+  overflow: hidden;
+}
+
+.careers-hero__bg { position: absolute; inset: 0; }
+.careers-hero__bg img { width: 100%; height: 100%; object-fit: cover; }
+.careers-hero__overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(7,13,26,0.93), rgba(13,31,60,0.85));
+}
+
+.careers-hero-content { position: relative; z-index: 1; max-width: 700px; }
+.careers-hero__sub {
+  font-size: 16px;
+  line-height: 1.8;
+  color: rgba(255,255,255,0.6);
+  margin-top: 20px;
+}
+
+/* Culture */
+.culture-section { padding: 120px 0; background: var(--dark); }
+
+.culture-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.culture-text p {
+  font-size: 15px;
+  line-height: 1.85;
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 16px;
+}
+
+.culture-img img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* Perks */
+.perks-section { padding: 100px 0; background: var(--navy); }
+
+.perks-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+}
+
+.perk-card {
+  padding: 44px 32px;
+  border: 1px solid rgba(255,255,255,0.05);
+  transition: background 0.3s;
+}
+
+.perk-card:hover { background: rgba(232,160,32,0.04); }
+
+.perk-icon {
+  width: 50px;
+  height: 50px;
+  border: 1px solid rgba(232,160,32,0.25);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+  margin-bottom: 24px;
+}
+
+.perk-card h3 {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 12px;
+}
+
+.perk-card p {
+  font-size: 13px;
+  line-height: 1.75;
+  color: rgba(255,255,255,0.5);
+}
+
+/* Roles */
+.roles-section { padding: 120px 0; background: var(--dark); }
+
+.roles-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.role-card {
+  padding: 40px;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 4px;
+  transition: border-color 0.3s;
+}
+
+.role-card:hover { border-color: rgba(232,160,32,0.2); }
+
+.role-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.role-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.role-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 12px;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 20px;
+  font-size: 11px;
+  color: rgba(255,255,255,0.5);
+}
+
+.role-tag--type {
+  border-color: rgba(232,160,32,0.3);
+  color: var(--gold);
+}
+
+.role-card__title {
+  font-family: var(--font-serif);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.role-desc {
+  font-size: 14px;
+  line-height: 1.8;
+  color: rgba(255,255,255,0.55);
+  margin-bottom: 24px;
+}
+
+.role-reqs h4 {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+.role-reqs ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.role-reqs li {
+  font-size: 13px;
+  color: rgba(255,255,255,0.55);
+  padding-left: 14px;
+  position: relative;
+}
+
+.role-reqs li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 6px;
+  height: 1px;
+  background: var(--gold);
+}
+
+/* Speculative */
+.speculative-section { padding: 100px 0; background: var(--navy); }
+
+.speculative-text {
+  font-size: 15px;
+  line-height: 1.85;
+  color: rgba(255,255,255,0.6);
+  max-width: 560px;
+  margin: 20px 0 36px;
+}
+
+@media (max-width: 1024px) {
+  .culture-grid { grid-template-columns: 1fr; gap: 48px; }
+  .perks-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .careers-hero { padding: 140px 0 80px; }
+  .perks-grid { grid-template-columns: 1fr; }
+  .role-card__header { flex-direction: column; }
+  .role-reqs ul { grid-template-columns: 1fr; }
+  .culture-section, .roles-section { padding: 80px 0; }
+}
